@@ -1,0 +1,27 @@
+# =======================================
+# SGJP Data Pipeline - Requirements (v1.2)
+# Autor: Fernando Caravana
+# Data: 2025-11-05
+#
+# Descrição:
+# Dependências necessárias para:
+# - Importação incremental de CSV via Google Sheets (pandas)
+# - Conversão para Parquet (pyarrow)
+# - Dashboard interativo (streamlit)
+# - Logs e manipulação de arquivos (pathlib, json, etc.)
+# =======================================
+
+# Manipulação de dados e CSV
+pandas==2.2.3
+
+# Suporte a arquivos Parquet
+pyarrow==17.0.0
+
+# Dashboard web
+streamlit==1.39.0
+
+# Utilidades diversas (logging, datas, etc.)
+python-dateutil==2.9.0.post0
+
+# Opcional: para execução local segura de URLs (caso necessário)
+requests==2.32.3
